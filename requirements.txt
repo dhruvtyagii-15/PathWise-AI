@@ -1,0 +1,33 @@
+# Core Backend Framework
+fastapi
+uvicorn[standard]
+
+# Data Handling & Processing
+pandas
+numpy
+
+# Machine Learning Libraries
+scikit-learn
+joblib
+
+# Optimization Algorithms
+networkx
+
+# API Requests
+requests
+aiohttp
+
+# Environment Variables Handling
+python-dotenv
+
+# Logging & Debugging
+loguru
+
+# Validation & Security
+pydantic
+email-validator
+passlib[bcrypt]
+bcrypt
+
+# Database
+sqlalchemy
