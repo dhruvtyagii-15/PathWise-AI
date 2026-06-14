@@ -1,4 +1,4 @@
-# 🌟 RouteWise AI
+# 🌟 PATHWISE AI
 ### *Next-Generation AI-Powered Multi-Stop Routing & Traffic Navigation System*
 
 <div align="center">
